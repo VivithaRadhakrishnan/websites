@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body,html{
+            margin: 0px;
+            padding: 0px;
+        }
+        .container{
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            height: 100vh;
+        }
+        header, footer{
+            background-color: #333;
+            color : white;
+            padding: 20px;
+        }
+        .header-content{
+            display: flex;
+            justify-content: space-between;
+        }
+        h1{
+            font-size: 25px;
+        }
+        a{
+            text-decoration: none;
+            color: white;
+        }
+        /* to change the a change the parent class */
+        nav.links_ref{
+            display: flex;
+            justify-content: flex-end;
+            text-align: center;
+            gap: 10px;
+            padding: 20px;
+        }
+        .main{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto auto;
+            gap :10px;
+            padding: 20px;
+        }
+        .section1,.section2{
+            /* border: 1px solid; */
+            /* padding: 20px; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .section1 img{
+            max-width: 100%;
+            height: auto;
+            /* border-radius: 20px; */
+            border-radius: 50%;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+          <div class="header-content">
+            <h1>Main Page</h1>
+            <nav class="links_ref">
+            <a href="#">Home</a>
+            <a href="#">Members</a>
+            <a href="#">Contact</a>
+            </nav>
+          </div>
+        </header>
+        <div class="main">
+            <div class="section1"><p>This is some text about the picture 1</p></div>
+            <div class="section1"><img src="./images/office1.jpg" alt="It is a picture of an office"></div>
+            <div class="section1"><img src="./images/office2.jpg" alt=""></div>
+            <div class="section1"><p>This is some text about the picture 2</p></div>
+            <div class="section1"><p>This is some text about the picture 3</p></div>
+            <div class="section1"><img src="./images/office3.jpg" alt="It is a picture of an office"></div>
+        </div>
+        <footer>
+            <p>Contact Us</p>
+            <ul>
+                <li>Email: info@yourbusiness.com</li>
+                <li>Phone: (123) 456-7890</li>
+                <li>Address: 123 Business Lane, Suite 400, City, ST 54321</li>
+            </ul>
+        </footer>
+    </div>
+</body>
+</html>
